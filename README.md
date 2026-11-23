@@ -30,7 +30,6 @@ the app repo.
 ## What's here
 
 ```
-halsail-2025/             Puppeteer pilot — HalSail-import CSVs + build guide
 scripts/
   emit-as-published-config.ts  admin CSVs + capture → as-published.config.json
   admin/                  hyc.ie admin scrapers (the capture tooling, from reshyc)
