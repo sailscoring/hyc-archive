@@ -30,10 +30,8 @@ the app repo.
 ## What's here
 
 ```
-2026-club-racing/         HYC's 2026 spring/summer reference data (see its README)
 halsail-2025/             Puppeteer pilot — HalSail-import CSVs + build guide
 scripts/
-  ftp-paths.ts            resolve the catalogue → JSON for the app's update-ftp-paths
   emit-as-published-config.ts  admin CSVs + capture → as-published.config.json
   admin/                  hyc.ie admin scrapers (the capture tooling, from reshyc)
 sources/
@@ -102,12 +100,12 @@ things deliberately stay **in the app**, next to the code they document:
   shipped behaviour of `lib/sailwave-import.ts`;
 - the **NHC1 reverse-engineering** write-up
   (`../sailscoring/docs/notes/sailwave/nhc1-reverse-engineering.md`) — distilled
-  docs; it points back at the `.xls` / `.py` sources here.
+  docs. Its sources (HYC's NHC1 spreadsheet and the reverse-engineering script)
+  were in `2026-club-racing/` here, removed in 2026-11; restore them from git
+  history if they're needed again.
 
 The as-published toolkit (parsers, generator, ingest client) lives in the app's
-`lib/archive-kit/` and is driven from here via config; the generic FTP-path
-threading also lives in the app (`../sailscoring/scripts/update-ftp-paths.ts`),
-with `scripts/ftp-paths.ts` here as the HYC-specific caller.
+`lib/archive-kit/` and is driven from here via config.
 
 ## Status
 

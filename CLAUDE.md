@@ -51,9 +51,7 @@ lives in the app repo under `../sailscoring/docs/` and `../sailscoring/reference
 This repo assumes the sibling app checkout at `../sailscoring`. The Sailwave
 importer-behaviour reference and the NHC1 reverse-engineering write-up stay in
 the app (next to the code they document); this repo points at them rather than
-forking them. The generic FTP-path threading also lives in the app
-(`scripts/update-ftp-paths.ts`); `scripts/ftp-paths.ts` here is the HYC caller
-that resolves the catalogue and feeds it.
+forking them.
 
 Reconstruction tooling, when added, should reuse the app's scoring engine and
 types by relative import (`../sailscoring/lib/scoring`, `../sailscoring/lib/types`)
