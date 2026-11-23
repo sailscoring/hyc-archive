@@ -2,7 +2,7 @@
   "name": "hyc-archive",
   "version": "0.0.0",
   "private": true,
-  "description": "Howth Yacht Club club-racing reference data and published-results capture for Sail Scoring",
+  "description": "Howth Yacht Club published-results capture and as-published ingest for Sail Scoring",
   "scripts": {
     "emit-as-published": "tsx scripts/emit-as-published-config.ts",
     "typecheck": "tsc6 --noEmit"

@@ -6,8 +6,8 @@ conventions.
 
 ## What this repo is
 
-A data archive, not an application. It holds Howth Yacht Club club-racing
-reference data, a maintained capture of the club's published results site
+A data archive, not an application. It holds a maintained capture of Howth
+Yacht Club's published results site
 (`sources/reshyc/`, originally vendored from the public `markmc/reshyc` repo —
 the capture automation now runs here), and the **as-published** ingest pipeline
 (app ADR-010) that feeds that history into Sail Scoring: display names from the

@@ -1,9 +1,9 @@
 # HYC results → Sail Scoring
 
-Howth Yacht Club club-racing **reference data**, a maintained **capture** of the
-club's published results site, and the **as-published ingest pipeline** that
-feeds that history into [Sail Scoring](https://app.sailscoring.ie) — kept out of
-the app repo, where `reference/data/` is for small illustrative fixtures.
+A maintained **capture** of Howth Yacht Club's published results site, and the
+**as-published ingest pipeline** that feeds that history into
+[Sail Scoring](https://app.sailscoring.ie) — kept out of the app repo, where
+`reference/data/` is for small illustrative fixtures.
 
 It is the HYC counterpart of the sibling [`dbsc-archive`](https://github.com/sailscoring/dbsc-archive)
 and [`iodai-archive`](https://github.com/sailscoring/iodai-archive) repos, and
