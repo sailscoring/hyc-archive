@@ -130,7 +130,6 @@ with `scripts/ftp-paths.ts` here as the HYC-specific caller.
   club, a blank means the club's own members rather than "unknown" (app #356).
   On this corpus that takes the draft from 6,312 clusters and 4,199 review
   suggestions to 5,714 and 1,019.
-- ⬜ Thread the 2026 live-series FTP paths into the HYC workspace.
 - ✅ 2026 as-published: every finished event the club published from
   Sailwave — all three series of each club racing group (the dinghies sailed
   two), the Tuesday Puppeteer Overall, and ten open events: Fireball
