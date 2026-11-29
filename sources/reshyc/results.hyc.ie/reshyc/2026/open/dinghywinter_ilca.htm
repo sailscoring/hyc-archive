@@ -115,6 +115,15 @@ details.seriesofficials > summary { cursor: pointer; color: #073358; font-weight
 details.seriesofficials ul { list-style: none; padding: 0; margin: 6px 0 0 0; }
 details.seriesofficials li { margin: 0 0 2px 0; }
 details.seriesofficials .role { color: #555; }
+/* The series' sponsors and trophy donors, under the header: a line of
+   names, or a row of logos where an entry has one. */
+.sponsors { margin: -6px auto 14px auto; max-width: 720px; }
+.sponsors p { margin: 0 0 6px 0; color: #444; }
+.sponsors p.sponsorlogos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 20px; }
+.sponsors .sponsorlead { font-size: 0.9em; }
+.sponsors a { text-decoration: none; }
+.sponsors a:hover { text-decoration: underline; }
+.sponsorlogo { display: block; height: 44px; width: auto; max-width: 160px; object-fit: contain; }
 /* One line with the sponsor strip the live pages add after it. */
 p.credit-inline { display: inline-block; margin: 1em 0.4em; }
 p.credit-inline > a { text-decoration: none; }
@@ -170,7 +179,7 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 </table>
 <div style="clear:both;"></div>
 <style>div.applicant-break {page-break-after:always;}</style>
-<h3 class="seriestitle">Results are provisional as of 17:53 GMT on 15 November 2026</h3>
+<h3 class="seriestitle">Results are provisional as of 16:26 GMT on 29 November 2026</h3>
 <h2>ILCA</h2>
 
 
@@ -178,11 +187,13 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 
 <h2>ILCA 7</h2>
 <div class="tablewrap"><table class="summarytable" cellspacing="0" cellpadding="0" border="0">
-<colgroup span="11">
+<colgroup span="13">
 <col class="rank" />
 <col class="sailno" />
 <col class="helmname" />
 <col class="club" />
+<col class="race" />
+<col class="race" />
 <col class="race" />
 <col class="race" />
 <col class="race" />
@@ -202,6 +213,8 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <th><a class="racelink" href="#ilca-7-r3">R3</a><span class="racedate">8 Nov</span></th>
 <th><a class="racelink" href="#ilca-7-r4">R4</a><span class="racedate">15 Nov</span></th>
 <th><a class="racelink" href="#ilca-7-r5">R5</a><span class="racedate">15 Nov</span></th>
+<th><a class="racelink" href="#ilca-7-r6">R6</a><span class="racedate">29 Nov</span></th>
+<th><a class="racelink" href="#ilca-7-r7">R7</a><span class="racedate">29 Nov</span></th>
 <th>Total</th>
 <th>Nett</th>
 </tr>
@@ -217,24 +230,13 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td class="discard">(10.0)</td>
 <td class="rank1">1.0</td>
 <td class="rank1">1.0</td>
-<td>16.0</td>
-<td>6.0</td>
+<td class="rank2">2.0</td>
+<td class="rank2">2.0</td>
+<td>20.0</td>
+<td>10.0</td>
 </tr>
 <tr class="even summaryrow">
 <td>2nd</td>
-<td>222551</td>
-<td>Daragh Kelleher</td>
-<td>SSC</td>
-<td class="rank1">1.0</td>
-<td class="rank1">1.0</td>
-<td class="discard">(8.0)</td>
-<td>4.0</td>
-<td class="rank3">3.0</td>
-<td>17.0</td>
-<td>9.0</td>
-</tr>
-<tr class="odd summaryrow">
-<td>3rd</td>
 <td>183109</td>
 <td>Tom Fox</td>
 <td>RSC</td>
@@ -243,21 +245,40 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td class="discard">(7.0)</td>
 <td class="rank2">2.0</td>
 <td class="rank2">2.0</td>
+<td class="rank3">3.0</td>
+<td>4.0</td>
+<td>24.0</td>
 <td>17.0</td>
-<td>10.0</td>
 </tr>
-<tr class="even summaryrow">
-<td>4th</td>
+<tr class="odd summaryrow">
+<td>3rd</td>
 <td>97</td>
 <td>David Kirwan</td>
 <td>MYC</td>
-<td class="discard">(5.0)</td>
+<td>5.0</td>
 <td>4.0</td>
 <td>4.0</td>
 <td class="rank3">3.0</td>
 <td>4.0</td>
-<td>20.0</td>
-<td>15.0</td>
+<td>6.0</td>
+<td class="discard">(17.0 DNC)</td>
+<td>43.0</td>
+<td>26.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>181204</td>
+<td>Viktor Sentiscev-Samoilov</td>
+<td>MYC/RStGYC</td>
+<td class="discard">(7.0)</td>
+<td>7.0</td>
+<td>5.0</td>
+<td>6.0</td>
+<td>5.0</td>
+<td>4.0</td>
+<td class="rank3">3.0</td>
+<td>37.0</td>
+<td>30.0</td>
 </tr>
 <tr class="odd summaryrow">
 <td>5th</td>
@@ -269,37 +290,28 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td class="rank2">2.0</td>
 <td class="discard">(7.0)</td>
 <td>7.0</td>
-<td>28.0</td>
-<td>21.0</td>
+<td>5.0</td>
+<td>5.0</td>
+<td>38.0</td>
+<td>31.0</td>
 </tr>
 <tr class="even summaryrow">
 <td>6th</td>
-<td>181204</td>
-<td>Viktor Sentiscev-Samoilov</td>
-<td>MYC/RStGYC</td>
-<td class="discard">(7.0)</td>
-<td>7.0</td>
-<td>5.0</td>
-<td>6.0</td>
-<td>5.0</td>
-<td>30.0</td>
-<td>23.0</td>
+<td>222551</td>
+<td>Daragh Kelleher</td>
+<td>SSC</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td>8.0</td>
+<td>4.0</td>
+<td class="rank3">3.0</td>
+<td class="discard">(17.0 DNC)</td>
+<td>17.0 DNC</td>
+<td>51.0</td>
+<td>34.0</td>
 </tr>
 <tr class="odd summaryrow">
 <td>7th</td>
-<td>204759</td>
-<td>Colm Cunningham</td>
-<td>MYC</td>
-<td>4.0</td>
-<td>5.0</td>
-<td>9.0</td>
-<td>8.0</td>
-<td class="discard">(13.0 DNF)</td>
-<td>39.0</td>
-<td>26.0</td>
-</tr>
-<tr class="even summaryrow">
-<td>8th</td>
 <td>201375</td>
 <td>Zander Mackay</td>
 <td>HYC</td>
@@ -308,8 +320,25 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td>6.0</td>
 <td class="discard">(11.0)</td>
 <td>8.0</td>
-<td>41.0</td>
-<td>30.0</td>
+<td>7.0</td>
+<td>6.0</td>
+<td>54.0</td>
+<td>43.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>8th</td>
+<td>204759</td>
+<td>Colm Cunningham</td>
+<td>MYC</td>
+<td>4.0</td>
+<td>5.0</td>
+<td>9.0</td>
+<td>8.0</td>
+<td>13.0 DNF</td>
+<td class="discard">(17.0 DNC)</td>
+<td>17.0 DNC</td>
+<td>73.0</td>
+<td>56.0</td>
 </tr>
 <tr class="odd summaryrow">
 <td>9th</td>
@@ -321,8 +350,10 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td class="rank3">3.0</td>
 <td>5.0</td>
 <td>6.0</td>
-<td>48.0</td>
-<td>31.0</td>
+<td>17.0 DNC</td>
+<td>17.0 DNC</td>
+<td>82.0</td>
+<td>65.0</td>
 </tr>
 <tr class="even summaryrow">
 <td>10th</td>
@@ -331,65 +362,60 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td>HYC</td>
 <td>10.0</td>
 <td>10.0</td>
-<td class="discard">(11.0)</td>
+<td>11.0</td>
 <td>10.0</td>
 <td>9.0</td>
-<td>50.0</td>
-<td>39.0</td>
+<td class="discard">(17.0 DNC)</td>
+<td>17.0 DNC</td>
+<td>84.0</td>
+<td>67.0</td>
 </tr>
 <tr class="odd summaryrow">
 <td>11th</td>
+<td>219127</td>
+<td>Dan O'Connell</td>
+<td>RStGYC</td>
+<td class="discard">(17.0 DNC)</td>
+<td>17.0 DNC</td>
+<td>17.0 DNC</td>
+<td>17.0 DNC</td>
+<td>17.0 DNC</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td>87.0</td>
+<td>70.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>12th</td>
 <td>187590</td>
 <td>Mark Kennedy</td>
 <td>HYC</td>
 <td>9.0</td>
 <td>9.0</td>
-<td class="discard">(13.0)</td>
+<td>13.0</td>
 <td>9.0</td>
 <td>13.0 DNF</td>
-<td>53.0</td>
-<td>40.0</td>
+<td class="discard">(17.0 DNC)</td>
+<td>17.0 DNC</td>
+<td>87.0</td>
+<td>70.0</td>
 </tr>
-<tr class="even summaryrow">
-<td>12th</td>
+<tr class="odd summaryrow">
+<td>13th</td>
 <td>207981</td>
 <td>Joseph Lydon</td>
 <td>SDC</td>
 <td>11.0</td>
 <td>11.0</td>
-<td class="discard">(12.0)</td>
+<td>12.0</td>
 <td>12.0</td>
 <td>10.0</td>
-<td>56.0</td>
-<td>44.0</td>
-</tr>
-<tr class="odd summaryrow">
-<td>13th</td>
-<td>214263</td>
-<td>Harry Dunne</td>
-<td>HYC</td>
 <td class="discard">(17.0 DNC)</td>
 <td>17.0 DNC</td>
-<td class="rank1">1.0</td>
-<td>17.0 DNC</td>
-<td>17.0 DNC</td>
-<td>69.0</td>
-<td>52.0</td>
+<td>90.0</td>
+<td>73.0</td>
 </tr>
 <tr class="even summaryrow">
-<td>14th</td>
-<td>173078</td>
-<td>Colin Kavanagh</td>
-<td>HYC</td>
-<td class="discard">(17.0 DNC)</td>
-<td>17.0 DNC</td>
-<td>17.0 DNC</td>
-<td>17.0 DNC</td>
-<td>17.0 DNC</td>
-<td>85.0</td>
-<td>68.0</td>
-</tr>
-<tr class="odd summaryrow">
 <td>14th</td>
 <td>204045</td>
 <td>Faolan OMurchu-Toner</td>
@@ -399,31 +425,52 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td>17.0 DNC</td>
 <td>17.0 DNC</td>
 <td>17.0 DNC</td>
+<td>9.0 DNF</td>
+<td>8.0 DNF</td>
+<td>102.0</td>
 <td>85.0</td>
-<td>68.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>15th</td>
+<td>214263</td>
+<td>Harry Dunne</td>
+<td>HYC</td>
+<td class="discard">(17.0 DNC)</td>
+<td>17.0 DNC</td>
+<td class="rank1">1.0</td>
+<td>17.0 DNC</td>
+<td>17.0 DNC</td>
+<td>17.0 DNC</td>
+<td>17.0 DNC</td>
+<td>103.0</td>
+<td>86.0</td>
 </tr>
 <tr class="even summaryrow">
-<td>14th</td>
-<td>219127</td>
-<td>Dan O'Connell</td>
-<td>RStGYC</td>
+<td>16th</td>
+<td>173078</td>
+<td>Colin Kavanagh</td>
+<td>HYC</td>
 <td class="discard">(17.0 DNC)</td>
 <td>17.0 DNC</td>
 <td>17.0 DNC</td>
 <td>17.0 DNC</td>
 <td>17.0 DNC</td>
-<td>85.0</td>
-<td>68.0</td>
+<td>17.0 DNC</td>
+<td>17.0 DNC</td>
+<td>119.0</td>
+<td>102.0</td>
 </tr>
 </tbody>
 </table></div>
 <h2>ILCA 6</h2>
 <div class="tablewrap"><table class="summarytable" cellspacing="0" cellpadding="0" border="0">
-<colgroup span="11">
+<colgroup span="13">
 <col class="rank" />
 <col class="sailno" />
 <col class="helmname" />
 <col class="club" />
+<col class="race" />
+<col class="race" />
 <col class="race" />
 <col class="race" />
 <col class="race" />
@@ -443,6 +490,8 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <th><a class="racelink" href="#ilca-6-r3">R3</a><span class="racedate">8 Nov</span></th>
 <th><a class="racelink" href="#ilca-6-r4">R4</a><span class="racedate">15 Nov</span></th>
 <th><a class="racelink" href="#ilca-6-r5">R5</a><span class="racedate">15 Nov</span></th>
+<th><a class="racelink" href="#ilca-6-r6">R6</a><span class="racedate">29 Nov</span></th>
+<th><a class="racelink" href="#ilca-6-r7">R7</a><span class="racedate">29 Nov</span></th>
 <th>Total</th>
 <th>Nett</th>
 </tr>
@@ -458,8 +507,10 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td class="discard">(4.0)</td>
 <td>3.0 SCP(2pts)</td>
 <td>3.0 SCP(2pts)</td>
-<td>12.0</td>
-<td>8.0</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td>14.0</td>
+<td>10.0</td>
 </tr>
 <tr class="even summaryrow">
 <td>2nd</td>
@@ -471,24 +522,13 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td>5.0</td>
 <td class="rank2">2.0</td>
 <td class="discard">(6.0 DNF)</td>
+<td class="rank3">3.0</td>
+<td class="rank3">3.0</td>
+<td>23.0</td>
 <td>17.0</td>
-<td>11.0</td>
 </tr>
 <tr class="odd summaryrow">
 <td>3rd</td>
-<td>144273</td>
-<td>Dylan Cassidy</td>
-<td>HYC</td>
-<td class="discard rank3">(3.0)</td>
-<td class="rank3">3.0</td>
-<td class="rank3">3.0</td>
-<td class="rank3">3.0</td>
-<td class="rank3">3.0</td>
-<td>15.0</td>
-<td>12.0</td>
-</tr>
-<tr class="even summaryrow">
-<td>4th</td>
 <td>141672</td>
 <td>Darragh Peelo</td>
 <td>MYC</td>
@@ -497,8 +537,25 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td class="rank1">1.0</td>
 <td>4.0</td>
 <td class="rank2">2.0</td>
+<td class="rank2">2.0</td>
+<td class="rank2">2.0</td>
+<td>27.0</td>
+<td>19.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>144273</td>
+<td>Dylan Cassidy</td>
+<td>HYC</td>
+<td class="rank3">3.0</td>
+<td class="rank3">3.0</td>
+<td class="rank3">3.0</td>
+<td class="rank3">3.0</td>
+<td class="rank3">3.0</td>
+<td class="discard">(4.0)</td>
+<td>4.0</td>
 <td>23.0</td>
-<td>15.0</td>
+<td>19.0</td>
 </tr>
 <tr class="odd summaryrow">
 <td>5th</td>
@@ -510,8 +567,10 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td class="rank2">2.0</td>
 <td>5.0</td>
 <td>4.0</td>
-<td>27.0</td>
-<td>19.0</td>
+<td>5.0</td>
+<td>5.0</td>
+<td>37.0</td>
+<td>29.0</td>
 </tr>
 <tr class="even summaryrow">
 <td>6th</td>
@@ -523,8 +582,10 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td class="discard">(8.0 DNC)</td>
 <td>8.0 DNC</td>
 <td>8.0 DNC</td>
-<td>34.0</td>
-<td>26.0</td>
+<td>8.0 DNC</td>
+<td>8.0 DNC</td>
+<td>50.0</td>
+<td>42.0</td>
 </tr>
 <tr class="odd summaryrow">
 <td>7th</td>
@@ -536,19 +597,23 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td class="discard">(8.0 DNC)</td>
 <td>8.0 DNC</td>
 <td>8.0 DNC</td>
-<td>36.0</td>
-<td>28.0</td>
+<td>8.0 DNC</td>
+<td>8.0 DNC</td>
+<td>52.0</td>
+<td>44.0</td>
 </tr>
 </tbody>
 </table></div>
 <h2>ILCA 4</h2>
 <div class="tablewrap"><table class="summarytable" cellspacing="0" cellpadding="0" border="0">
-<colgroup span="12">
+<colgroup span="14">
 <col class="rank" />
 <col class="sailno" />
 <col class="boatclass" />
 <col class="helmname" />
 <col class="club" />
+<col class="race" />
+<col class="race" />
 <col class="race" />
 <col class="race" />
 <col class="race" />
@@ -569,6 +634,8 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <th><a class="racelink" href="#ilca-4-r3">R3</a><span class="racedate">8 Nov</span></th>
 <th><a class="racelink" href="#ilca-4-r4">R4</a><span class="racedate">15 Nov</span></th>
 <th><a class="racelink" href="#ilca-4-r5">R5</a><span class="racedate">15 Nov</span></th>
+<th><a class="racelink" href="#ilca-4-r6">R6</a><span class="racedate">29 Nov</span></th>
+<th><a class="racelink" href="#ilca-4-r7">R7</a><span class="racedate">29 Nov</span></th>
 <th>Total</th>
 <th>Nett</th>
 </tr>
@@ -583,10 +650,12 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td class="rank1">1.0</td>
 <td class="rank1">1.0</td>
 <td class="rank1">1.0</td>
-<td class="discard rank3">(3.0)</td>
 <td class="rank3">3.0</td>
-<td>9.0</td>
-<td>6.0</td>
+<td class="rank3">3.0</td>
+<td>4.0 DNF</td>
+<td class="discard">(9.0 DNC)</td>
+<td>22.0</td>
+<td>13.0</td>
 </tr>
 <tr class="even summaryrow">
 <td>2nd</td>
@@ -599,8 +668,10 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td>9.0 DNC</td>
 <td class="rank1">1.0</td>
 <td class="rank1">1.0</td>
-<td>29.0</td>
-<td>20.0</td>
+<td class="rank1">1.0</td>
+<td class="rank1">1.0</td>
+<td>31.0</td>
+<td>22.0</td>
 </tr>
 <tr class="odd summaryrow">
 <td>3rd</td>
@@ -613,8 +684,10 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td>9.0 DNC</td>
 <td class="rank2">2.0</td>
 <td class="rank2">2.0</td>
-<td>31.0</td>
-<td>22.0</td>
+<td>4.0 SCP(2pts)</td>
+<td>3.0 SCP(2pts)</td>
+<td>38.0</td>
+<td>29.0</td>
 </tr>
 <tr class="even summaryrow">
 <td>4th</td>
@@ -627,8 +700,10 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td class="discard">(9.0 DNC)</td>
 <td>9.0 DNC</td>
 <td>9.0 DNC</td>
-<td>33.0</td>
-<td>24.0</td>
+<td>9.0 DNC</td>
+<td>9.0 DNC</td>
+<td>51.0</td>
+<td>42.0</td>
 </tr>
 <tr class="odd summaryrow">
 <td>5th</td>
@@ -641,8 +716,10 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td class="discard">(9.0 DNC)</td>
 <td>9.0 DNC</td>
 <td>9.0 DNC</td>
-<td>35.0</td>
-<td>26.0</td>
+<td>9.0 DNC</td>
+<td>9.0 DNC</td>
+<td>53.0</td>
+<td>44.0</td>
 </tr>
 <tr class="even summaryrow">
 <td>6th</td>
@@ -655,8 +732,10 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td class="rank2">2.0</td>
 <td>9.0 DNC</td>
 <td>9.0 DNC</td>
-<td>38.0</td>
-<td>29.0</td>
+<td>9.0 DNC</td>
+<td>9.0 DNC</td>
+<td>56.0</td>
+<td>47.0</td>
 </tr>
 <tr class="odd summaryrow">
 <td>7th</td>
@@ -669,8 +748,10 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td>9.0 DNC</td>
 <td>9.0 DNC</td>
 <td>9.0 DNC</td>
-<td>45.0</td>
-<td>36.0</td>
+<td>9.0 DNC</td>
+<td>9.0 DNC</td>
+<td>63.0</td>
+<td>54.0</td>
 </tr>
 <tr class="even summaryrow">
 <td>7th</td>
@@ -683,8 +764,10 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td>9.0 DNC</td>
 <td>9.0 DNC</td>
 <td>9.0 DNC</td>
-<td>45.0</td>
-<td>36.0</td>
+<td>9.0 DNC</td>
+<td>9.0 DNC</td>
+<td>63.0</td>
+<td>54.0</td>
 </tr>
 </tbody>
 </table></div>
@@ -1213,6 +1296,155 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 </tr>
 </tbody>
 </table></div>
+<h3 class="racetitle" id="ilca-7-r6">R6&nbsp;&mdash;&nbsp;29 Nov 2026 &mdash; Start: 10:48:00</h3>
+<div class="tablewrap"><table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="5">
+<col class="rank" />
+<col class="sailno" />
+<col class="helmname" />
+<col class="club" />
+
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Sail No</th>
+<th>Helm / Crew</th>
+<th>Club</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td class="rank1">1</td>
+<td>219127</td>
+<td>Dan O'Connell</td>
+<td>RStGYC</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td class="rank2">2</td>
+<td>43</td>
+<td>Conor Murphy</td>
+<td>HYC</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td class="rank3">3</td>
+<td>183109</td>
+<td>Tom Fox</td>
+<td>RSC</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>181204</td>
+<td>Viktor Sentiscev-Samoilov</td>
+<td>MYC/RStGYC</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>216101</td>
+<td>Davie Carr</td>
+<td>HYC</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>97</td>
+<td>David Kirwan</td>
+<td>MYC</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>201375</td>
+<td>Zander Mackay</td>
+<td>HYC</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td></td>
+<td>204045</td>
+<td>Faolan OMurchu-Toner</td>
+<td>HYC</td>
+<td>9.0 DNF</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="racetitle" id="ilca-7-r7">R7&nbsp;&mdash;&nbsp;29 Nov 2026 &mdash; Start: 11:45:00</h3>
+<div class="tablewrap"><table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="5">
+<col class="rank" />
+<col class="sailno" />
+<col class="helmname" />
+<col class="club" />
+
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Sail No</th>
+<th>Helm / Crew</th>
+<th>Club</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td class="rank1">1</td>
+<td>219127</td>
+<td>Dan O'Connell</td>
+<td>RStGYC</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td class="rank2">2</td>
+<td>43</td>
+<td>Conor Murphy</td>
+<td>HYC</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td class="rank3">3</td>
+<td>181204</td>
+<td>Viktor Sentiscev-Samoilov</td>
+<td>MYC/RStGYC</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>183109</td>
+<td>Tom Fox</td>
+<td>RSC</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>216101</td>
+<td>Davie Carr</td>
+<td>HYC</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>201375</td>
+<td>Zander Mackay</td>
+<td>HYC</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td></td>
+<td>204045</td>
+<td>Faolan OMurchu-Toner</td>
+<td>HYC</td>
+<td>8.0 DNF</td>
+</tr>
+</tbody>
+</table></div>
 </section>
 <section class="fleetraces" id="ilca-6-races">
 <h2>ILCA 6 &mdash; race results</h2>
@@ -1501,6 +1733,120 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 </tr>
 </tbody>
 </table></div>
+<h3 class="racetitle" id="ilca-6-r6">R6&nbsp;&mdash;&nbsp;29 Nov 2026 &mdash; Start: 10:48:00</h3>
+<div class="tablewrap"><table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="5">
+<col class="rank" />
+<col class="sailno" />
+<col class="helmname" />
+<col class="club" />
+
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Sail No</th>
+<th>Helm / Crew</th>
+<th>Club</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td class="rank1">1</td>
+<td>194945</td>
+<td>Marco Sorgassi</td>
+<td>RStGYC</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td class="rank2">2</td>
+<td>141672</td>
+<td>Darragh Peelo</td>
+<td>MYC</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td class="rank3">3</td>
+<td>173133</td>
+<td>Peter Hassett</td>
+<td>ISA</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>144273</td>
+<td>Dylan Cassidy</td>
+<td>HYC</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>211171</td>
+<td>Troy Hopkins</td>
+<td>HYC</td>
+<td>5.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="racetitle" id="ilca-6-r7">R7&nbsp;&mdash;&nbsp;29 Nov 2026 &mdash; Start: 11:45:00</h3>
+<div class="tablewrap"><table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="5">
+<col class="rank" />
+<col class="sailno" />
+<col class="helmname" />
+<col class="club" />
+
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Sail No</th>
+<th>Helm / Crew</th>
+<th>Club</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td class="rank1">1</td>
+<td>194945</td>
+<td>Marco Sorgassi</td>
+<td>RStGYC</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td class="rank2">2</td>
+<td>141672</td>
+<td>Darragh Peelo</td>
+<td>MYC</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td class="rank3">3</td>
+<td>173133</td>
+<td>Peter Hassett</td>
+<td>ISA</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>144273</td>
+<td>Dylan Cassidy</td>
+<td>HYC</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>211171</td>
+<td>Troy Hopkins</td>
+<td>HYC</td>
+<td>5.0</td>
+</tr>
+</tbody>
+</table></div>
 </section>
 <section class="fleetraces" id="ilca-4-races">
 <h2>ILCA 4 &mdash; race results</h2>
@@ -1733,6 +2079,94 @@ th[aria-sort="descending"]::after { content: " ▼"; font-size: 0.75em; }
 <td>Liam Kingston</td>
 <td>HYC</td>
 <td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="racetitle" id="ilca-4-r6">R6&nbsp;&mdash;&nbsp;29 Nov 2026 &mdash; Start: 10:48:00</h3>
+<div class="tablewrap"><table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="6">
+<col class="rank" />
+<col class="sailno" />
+<col class="boatclass" />
+<col class="helmname" />
+<col class="club" />
+
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Sail No</th>
+<th>Class</th>
+<th>Helm / Crew</th>
+<th>Club</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td class="rank1">1</td>
+<td>224480</td>
+<td>ILCA 4</td>
+<td>Alex Butcher</td>
+<td>HYC/SSBC</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td class="rank2">2</td>
+<td>209095</td>
+<td>ILCA 4</td>
+<td>Liam Sweeney</td>
+<td>HYC/LRYC</td>
+<td>4.0 SCP(2pts)</td>
+</tr>
+<tr class="odd racerow">
+<td></td>
+<td>212389</td>
+<td>ILCA 4</td>
+<td>Liam Kingston</td>
+<td>HYC</td>
+<td>4.0 DNF</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="racetitle" id="ilca-4-r7">R7&nbsp;&mdash;&nbsp;29 Nov 2026 &mdash; Start: 11:45:00</h3>
+<div class="tablewrap"><table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="6">
+<col class="rank" />
+<col class="sailno" />
+<col class="boatclass" />
+<col class="helmname" />
+<col class="club" />
+
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Sail No</th>
+<th>Class</th>
+<th>Helm / Crew</th>
+<th>Club</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td class="rank1">1</td>
+<td>224480</td>
+<td>ILCA 4</td>
+<td>Alex Butcher</td>
+<td>HYC/SSBC</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td class="rank2">2</td>
+<td>209095</td>
+<td>ILCA 4</td>
+<td>Liam Sweeney</td>
+<td>HYC/LRYC</td>
+<td>3.0 SCP(2pts)</td>
 </tr>
 </tbody>
 </table></div>
