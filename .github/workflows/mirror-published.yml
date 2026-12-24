@@ -1,0 +1,23 @@
+# Mirror what the hyc workspace publishes on Sail Scoring into published/: the
+# stored pages and the `.sailscoring.json` data files. The counterpart of
+# backup-ftp.yml, for the results the club now scores in Sail Scoring.
+#
+# The job itself is the app repo's reusable workflow, which merges its own pull
+# request. It is not followed by an as-published ingest, as the backups are:
+# published/ is a record, not ingest input.
+name: mirror-published
+run-name: Mirror the hyc workspace's publications
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: 17 5 * * *
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  mirror:
+    uses: sailscoring/sailscoring/.github/workflows/mirror-published.yml@main
+    with:
+      workspace: hyc
+    secrets:
+      token: ${{ secrets.SAILSCORING_ARCHIVIST_TOKEN }}

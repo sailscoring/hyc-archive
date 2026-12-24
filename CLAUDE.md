@@ -28,7 +28,8 @@ lives in the app repo under `../sailscoring/docs/` and `../sailscoring/reference
    reproducibility; do not edit it, and do not relicense it (see README
    "Licensing"). Our own artifacts (the as-published config, normalised
    catalogues) are the deliverables. New capture lands via the backup
-   workflows, not by hand.
+   workflows, not by hand. The same goes for `published/`, the mirror of what
+   the club publishes on Sail Scoring, which `mirror-published.yml` writes.
 
 2. **Only real published data.** If a result is missing from the capture, leave
    it missing — do not fabricate, interpolate, or guess. Partial coverage is fine.

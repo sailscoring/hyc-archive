@@ -39,6 +39,8 @@ sources/
     admin/                  per-year (event, class) → page catalogues, with the
                             display names the club published under
     summaries/              yearly prize-winner summary PDFs, 1996–
+published/                what the club publishes on Sail Scoring, mirrored daily
+                          by mirror-published.yml (its first run creates it)
 Makefile                  the capture targets: backup / admin-backup / summaries-backup
 as-published.config.json  generated ingest config (committed; input to the app's
                           archive-generate)
@@ -55,6 +57,8 @@ as-published-display-only.json  pages re-presenting racing another page of the
   backup-admin.yml        daily admin-DB capture → PR → auto-merge
   backup-summaries.yml    on-demand summaries capture → PR → auto-merge
   as-published.yml        emit → generate → push to the hyc workspace
+  mirror-published.yml    daily copy of the workspace's publications → PR →
+                          auto-merge (the app's reusable workflow)
 ```
 
 The capture automation moved here from [`markmc/reshyc`](https://github.com/markmc/reshyc)
@@ -83,6 +87,15 @@ The capture automation moved here from [`markmc/reshyc`](https://github.com/mark
    workspace- and capability-scoped archivist token. Ingest is idempotent —
    unchanged documents are no-ops by content hash. **Armed**: every change to
    `main` re-ingests, including the backups' automated merges.
+
+The other direction is the **mirror**: a daily job copies what the club
+publishes on Sail Scoring (each page as stored, and its `.sailscoring.json`
+data file) into `published/`, laid out as below `/p/hyc/`, with a
+`manifest.json` of every publication. It leaves out the as-published series,
+whose source is already here, and keeps the files of anything later taken
+down. It is a record, never ingest input, which is why it isn't under
+`sources/`. The FTP capture carries on beside it. The app's
+`docs/design/as-published-archives.md` describes the job.
 
 Currently: **429 series / 1,578 fleet pages / ~21,200 competitor rows** across
 2013–2025 plus the finished 2026 club series and open events emit and generate
@@ -148,5 +161,6 @@ The as-published toolkit (parsers, generator, ingest client) lives in the app's
 
 Our own code and derived artifacts are MIT ([`LICENSE`](LICENSE)); normalised
 data we produce is CC0 ([`LICENSE-DATA`](LICENSE-DATA)). The verbatim captured
-pages and PDFs under `sources/reshyc/` are third-party HYC output, kept for
-reproducibility and not relicensed.
+pages and PDFs under `sources/reshyc/`, and the club's published results under
+`published/`, are third-party HYC output, kept for reproducibility and not
+relicensed.
