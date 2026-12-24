@@ -1,0 +1,178 @@
+{
+  "publications": {
+    "1d1001b3-26a1-4e22-ad47-7f21fd47cede": {
+      "asPublished": false,
+      "contentHash": "07dbefde040c84d82e86f5f7fd5504ef34ccd33f5371d9fb0a3b9b5d95051544",
+      "dataFile": "2026/2026-dinghy-regatta.sailscoring.json",
+      "name": "2026 Dinghy Regatta",
+      "pages": [
+        "2026/2026-dinghy-regatta/overall.html",
+        "2026/2026-dinghy-regatta/idra-14.html",
+        "2026/2026-dinghy-regatta/optimist.html",
+        "2026/2026-dinghy-regatta/py-inner.html",
+        "2026/2026-dinghy-regatta/py-main.html",
+        "2026/2026-dinghy-regatta/entries.html"
+      ],
+      "publishedAt": "2026-11-23T14:51:37.852Z",
+      "seriesId": "1431a1c2-3f6d-432f-9779-48318b590f53",
+      "slug": "2026",
+      "status": "published"
+    },
+    "1f428fb4-c316-4fce-99db-8cf07e5a14db": {
+      "asPublished": false,
+      "contentHash": "bce4f772bc16400e5acf540e72f42eacb31b8183749dc8cbdd33cd6e134cf70c",
+      "dataFile": null,
+      "name": "ILCA Irish Masters' Championship",
+      "pages": [
+        "2026/ilca-masters/ilca-6.html",
+        "2026/ilca-masters/ilca-7.html"
+      ],
+      "publishedAt": "2026-07-30T21:40:06.606Z",
+      "seriesId": "d6489b51-c3f6-4840-8198-82554d933590",
+      "slug": "2026",
+      "status": "published"
+    },
+    "217fec14-4969-4d5d-8028-591860734cc1": {
+      "asPublished": false,
+      "contentHash": "a268df7399aeb217717282790f312957bc3a2d2a65a15f80ca53a0c014fee92b",
+      "dataFile": "2026/autumn-league-2026-offshore-fleets.sailscoring.json",
+      "name": "Autumn League 2026 - Offshore Fleets",
+      "pages": [
+        "2026/autumn-league/class-1.html",
+        "2026/autumn-league/class-2.html",
+        "2026/autumn-league/class-3.html",
+        "2026/autumn-league/ns-class-4.html",
+        "2026/autumn-league/ns-class-5.html",
+        "2026/autumn-league/echo-experimental.html",
+        "2026/autumn-league/orc-experimental.html",
+        "2026/autumn-league/offshore-entries.html"
+      ],
+      "publishedAt": "2026-10-27T11:30:42.540Z",
+      "seriesId": "ece1d162-f85d-4bc6-8306-71813f129f91",
+      "slug": "2026",
+      "status": "published"
+    },
+    "525ea4fe-d9bc-4e83-8af0-593d45eb93e9": {
+      "asPublished": false,
+      "contentHash": "e3e854052ed77c020c25ad9a5e827f122e423d351fa6586e60c848c8fa3a45a1",
+      "dataFile": "2026/wednesdays-cruisers-2026-end-of-season-echo-analysis.sailscoring.json",
+      "name": "Wednesdays - Cruisers 2026 - End of Season ECHO Analysis",
+      "pages": [
+        "2026/wednesdays-cruisers-end-of-season-echo-analysis/division-a-echo.html",
+        "2026/wednesdays-cruisers-end-of-season-echo-analysis/division-b-echo.html",
+        "2026/wednesdays-cruisers-end-of-season-echo-analysis/division-c-non-spinnaker-echo.html",
+        "2026/wednesdays-cruisers-end-of-season-echo-analysis/entries.html"
+      ],
+      "publishedAt": "2026-11-23T15:21:18.756Z",
+      "seriesId": "db774121-6cf1-4ec7-b5f6-83a4b5fb2126",
+      "slug": "2026",
+      "status": "published"
+    },
+    "6018e34a-b137-4970-9330-2734ae4fabd1": {
+      "asPublished": false,
+      "contentHash": "0d6eb05db6da890287d6d52ab6d2f7f943ead46e3fb687d6a83481e3895e66f6",
+      "dataFile": "2026/dinghy-frostbite-winter-2026.sailscoring.json",
+      "name": "Dinghy Frostbite Winter 2026",
+      "pages": [
+        "2026/dinghy-frostbite-winter/ilca.html",
+        "2026/dinghy-frostbite-winter/m15.html",
+        "2026/dinghy-frostbite-winter/py.html",
+        "2026/dinghy-frostbite-winter/entries.html"
+      ],
+      "publishedAt": "2026-12-13T16:27:22.421Z",
+      "seriesId": "7b7d3f9e-31d6-424e-bffc-10db701f8274",
+      "slug": "2026",
+      "status": "published"
+    },
+    "68f53c65-7824-4a5e-83e7-0e7cc289a506": {
+      "asPublished": false,
+      "contentHash": "66364fe678e3eb0b1ab5778b7ff9735aff135c69a247c1d20366157ca99ad840",
+      "dataFile": null,
+      "name": "Women At The Helm 2026",
+      "pages": [
+        "2026/wath/dinghy.html",
+        "2026/wath/puppeteer.html",
+        "2026/wath/j80.html",
+        "2026/wath/howth-17.html",
+        "2026/wath/squib.html"
+      ],
+      "publishedAt": "2026-07-30T21:39:06.366Z",
+      "seriesId": "d8ddac29-49bf-406e-8394-150e0ebf3275",
+      "slug": "2026",
+      "status": "published"
+    },
+    "89550c34-030d-4cd1-967e-5ee9f253924a": {
+      "asPublished": false,
+      "contentHash": "298c79ed54ba2341720c1b2fa9adcf43d727bce77f8c71d3039319e0b45c5934",
+      "dataFile": "2026/2026-puppeteer-22-championships.sailscoring.json",
+      "name": "2026 Puppeteer 22 Championships",
+      "pages": [
+        "2026/puppeteer-22-championships/overall.html",
+        "2026/puppeteer-22-championships/entries.html"
+      ],
+      "publishedAt": "2026-09-20T11:15:29.011Z",
+      "seriesId": "2eda6a02-bd13-41aa-b935-ef99243d1be9",
+      "slug": "2026",
+      "status": "published"
+    },
+    "b21c3f08-ede2-48c6-a6a6-b0d155dd1521": {
+      "asPublished": false,
+      "contentHash": "79d30ca70339c5afac26bd85347d68311923d8948ccabcf00a0b954d8400a497",
+      "dataFile": null,
+      "name": "Melges 15 Northern Championships",
+      "pages": [
+        "2026/m15-northerns/standings.html"
+      ],
+      "publishedAt": "2026-07-30T21:39:45.590Z",
+      "seriesId": "abd8ab17-0084-4509-8354-ce1db450c361",
+      "slug": "2026",
+      "status": "published"
+    },
+    "d8d13f55-fe01-4cea-b69c-8d70d6456f86": {
+      "asPublished": false,
+      "contentHash": "4d4ea962800ae5231270621ccec47b299edfe7ace8e75f22522c56848fc0dedf",
+      "dataFile": "2026/2026-brass-monkeys-winter-series.sailscoring.json",
+      "name": "2026 Brass Monkeys - Winter Series",
+      "pages": [
+        "2026/2026-brass-monkeys-winter-series/overall.html",
+        "2026/2026-brass-monkeys-winter-series/entries.html"
+      ],
+      "publishedAt": "2026-12-12T18:14:22.494Z",
+      "seriesId": "15d10ab9-9fbe-4273-93cb-9a224b829c2a",
+      "slug": "2026",
+      "status": "published"
+    },
+    "ddb3c4a6-34dc-4cfd-8919-134725a82fce": {
+      "asPublished": false,
+      "contentHash": "9397fbb3922d33f531ba01a310989080ba900673c394428439733f9e6e52fb87",
+      "dataFile": null,
+      "name": "2026 GP14 Leinster Championships",
+      "pages": [
+        "2026/gp14-leinsters/standings.html",
+        "2026/gp14-leinsters/prizes.html"
+      ],
+      "publishedAt": "2026-07-30T21:39:25.413Z",
+      "seriesId": "0dd38063-2408-4ddb-99a6-8e7f0c41726f",
+      "slug": "2026",
+      "status": "published"
+    },
+    "efcc1d17-8869-4aca-a49b-4abed8f6fb37": {
+      "asPublished": false,
+      "contentHash": "48bf2eeb31e7c738433d75f417483ee59c473dc54c54ad5a7c709275248f2d26",
+      "dataFile": "2026/autumn-league-2026-inshore-fleets.sailscoring.json",
+      "name": "Autumn League 2026 - Inshore Fleets",
+      "pages": [
+        "2026/autumn-league/puppeteer-22.html",
+        "2026/autumn-league/squib.html",
+        "2026/autumn-league/howth-17.html",
+        "2026/autumn-league/inshore-entries.html"
+      ],
+      "publishedAt": "2026-10-23T07:18:36.056Z",
+      "seriesId": "6417cf5f-3e3a-4a96-a0d4-010e1940fed4",
+      "slug": "2026",
+      "status": "published"
+    }
+  },
+  "version": 1,
+  "workspace": "hyc"
+}
