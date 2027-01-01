@@ -174,14 +174,14 @@
     },
     "f8d5e0bb-9f5e-4cbf-8b0b-20d932a2eaed": {
       "asPublished": false,
-      "contentHash": "45b70ac0bb58fb32d6ed40c18dd22e43ae0c761694bf21a5260171b490dfdc80",
-      "dataFile": null,
+      "contentHash": "63eb4858ab82b2f7a017cadebd7de5756ec325aca1720539757d4fe06cf23b8d",
+      "dataFile": "2027/new-year-s-day-dinghy-race-2027.sailscoring.json",
       "name": "New Year's Day Dinghy Race 2027",
       "pages": [
         "2027/new-year-s-day-dinghy-race/standings.html",
         "2027/new-year-s-day-dinghy-race/entries.html"
       ],
-      "publishedAt": "2026-12-31T10:14:46.082Z",
+      "publishedAt": "2027-01-01T13:20:52.876Z",
       "seriesId": "715de57b-bf1b-4724-abf0-2a70e30a7c1c",
       "slug": "2027",
       "status": "published"
